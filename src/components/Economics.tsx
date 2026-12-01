@@ -249,7 +249,7 @@ export default function Economics() {
             <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
               <div className="flex items-center gap-1.5 text-xs text-[rgba(30,50,90,0.65)]">
                 <TrendingUp className="w-4 h-4 text-[#14F195]" />
-                <span>Steady television asset base scaling, up 104% from base release.</span>
+                <span>Steady total value locked growth, up 104% from base release.</span>
               </div>
               <motion.button 
                 whileHover={{ scale: 1.02 }}
